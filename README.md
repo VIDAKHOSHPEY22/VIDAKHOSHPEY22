@@ -19,7 +19,7 @@
 <p align="center">👇🏻 ترجمه به فارسی</p>
 
 <p align="center">
-  <a href="https://github.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/blob/730f591a844a43ea928fb2b45cd8ae109517e4be/README_FA.md">
+  <a href="https://github.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/blob/main/README_FA.md">
     <img src="https://img.shields.io/badge/🇮🇷%20Persian-198754?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Persian Version">
   </a>
 </p>
