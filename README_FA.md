@@ -1,90 +1,309 @@
-
-<!-- English Version -->
-
 <div align="center">
-  <a href="https://github.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/blob/main/README.md" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/View_in_English-1E90FF?style=for-the-badge&logo=google-translate&logoColor=white" alt="View in English" />
-  </a>
+<a name="top"></a>
+
+<img src="https://komarev.com/ghpvc/?username=VIDAKHOSHPEY22&style=for-the-badge&color=6D28D9"/>
+
+<img src="https://img.shields.io/github/followers/VIDAKHOSHPEY22?style=for-the-badge&color=6D28D9&logo=github&logoColor=white"/>
+
+<img src="https://img.shields.io/github/stars/VIDAKHOSHPEY22?style=for-the-badge&color=6D28D9&logo=github&logoColor=white"/>
+
+<a href="https://docs.github.com/en/developers/overview/github-developer-program">
+  <img src="https://img.shields.io/badge/Open%20Source-GitHub%20Developer-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Open Source GitHub Developer">
+</a>
+
 </div>
 
-<p align="center" style="margin-top: 1em;">
-  <em style="color: #8A2BE2; font-size: 18px;">
-    خالق تجربیات دیجیتالی تمیز، خلاقانه و مقیاس‌پذیر با قلب و منطق 💡
-  </em>
+---
+
+<!-- English Version -->
+<p align="center">👇🏻 English Version</p>
+
+<p align="center">
+  <a href="https://github.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/blob/main/README.md">
+    <img src="https://img.shields.io/badge/🇬🇧%20English-0D6EFD?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English Version">
+  </a>
+</p>
+
+<!-- Persian content starts here -->
+
+
+<p align="center">
+  <em style="color: #8A2BE2; font-size: 18px;">ساخت تجربه‌های دیجیتال تمیز، خلاقانه و مقیاس‌پذیر با قلب و منطق 💡</em>
+</p>
+
+<p align="center">
+  <strong style="font-size: 20px; color: #DA70D6;">ویدا خوش پی</strong>
+  <br>
+  <span style="font-size: 18px; color: #8A2BE2;">Vida Khoshpey</span>
 </p>
 
 ---
 
-## 🚀 درباره من
-توسعه‌دهنده پرشور فول‌استک که معتقد است کد فقط سینتکس نیست، بلکه روایت‌گری است. من خلاقیت و منطق را ترکیب می‌کنم تا تجربیات دیجیتالی معنی‌دار خلق کنم.
+<div align="center">
 
----
-<h2 align="center" style="color:#d63031;">
-  💫 یکی از برترین کدنویسان گیت‌هاب در ایران
-</h2>
+## 🤖 Dumirror_Robo
 
 <p align="center">
-  <a href="https://committers.top/iran" target="_blank">
-    <img src="https://user-badge.committers.top/iran/VIDAKHOSHPEY22.svg?refresh=1" 
-         alt="برترین مشارکت‌کنندگان گیت‌هاب در ایران" 
-         width="160" 
-         style="vertical-align: middle;" />
+  <a href="https://www.arduino.cc/reference/en/libraries/dumirror_robo/">
+    <img src="https://img.shields.io/badge/Arduino%20Library%20Manager-Available-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Available in Arduino Library Manager"/>
+  </a>
+  <a href="https://github.com/VIDAKHOSHPEY22/Dumirror_Robo/releases/download/v1.1.0/Dumirror_Robo-1.1.0.zip">
+    <img src="https://img.shields.io/badge/⬇%20Download-Dumirror_Robo%20v1.1.0-8B5CF6?style=for-the-badge" alt="Download Dumirror_Robo v1.1.0"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>یک کتابخانه‌ی متن‌باز برای نمایش چهره‌های انیمیشنی ربات روی نمایشگرهای OLED مدل SSD1306 با ابعاد ۱۲۸×۶۴.</b>
+  <br>
+  با آردوینو و میکروکنترلرهای سازگار، ربات‌های همراه DIY با چهره‌های گویا بساز.
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VIDAKHOSHPEY22/Dumirror_Robo/4d8732357fca43e7da1d9d40e786dab11110a815/images/animations/sneeze.gif" alt="Dumirror_Robo sneeze animation" width="260"/>
+  <img src="https://raw.githubusercontent.com/VIDAKHOSHPEY22/Dumirror_Robo/4d8732357fca43e7da1d9d40e786dab11110a815/images/animations/heartbeat.gif" alt="Dumirror_Robo heartbeat animation" width="260"/>
+  <img src="https://raw.githubusercontent.com/VIDAKHOSHPEY22/Dumirror_Robo/4d8732357fca43e7da1d9d40e786dab11110a815/images/animations/blink.gif" alt="Dumirror_Robo blink animation" width="260"/>
+  <br>
+  <sub>حالت‌های چهره‌ی انیمیشنی، فریم به فریم.</sub>
+</p>
+
+<p align="center">
+  <b>😍 به رباتت شخصیت بده — همین امروز کتابخانه را امتحان کن!</b>
+  <br>
+  ۱۹ چهره · ۱۰ انیمیشن · شخصیت بی‌پایان. کلونش کن، فلشش کن و رباتت را زنده کن.
+</p>
+
+<p align="center">
+  <a href="https://github.com/VIDAKHOSHPEY22/Dumirror_Robo">
+    <img src="https://img.shields.io/badge/⭐%20View%20on%20GitHub-Dumirror_Robo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Dumirror_Robo on GitHub"/>
+  </a>
+  <a href="https://VIDAKHOSHPEY22.github.io/Dumirror_Robo/">
+    <img src="https://img.shields.io/badge/Live%20Gallery-Explore%20the%20Faces-8B5CF6?style=for-the-badge" alt="Live Gallery"/>
+  </a>
+  <a href="https://youtube.com/shorts/KHJu6yjl5UQ?si=UCTxdlIKvH-6HVmy">
+    <img src="https://img.shields.io/badge/YouTube-Watch%20the%20Demo-red?style=for-the-badge&logo=youtube" alt="Watch the Demo on Youtube"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"/></a>
+  <img src="https://img.shields.io/badge/version-1.1.0-8B5CF6" alt="Version 1.1.0"/>
+  <img src="https://img.shields.io/badge/static%20faces-19-8B5CF6" alt="19 Static Faces"/>
+  <img src="https://img.shields.io/badge/animations-10-EC4899" alt="10 Animations"/>
+  <img src="https://img.shields.io/badge/architectures-AVR%20%7C%20ESP32%20%7C%20ESP8266%20%7C%20RP2040-00979D" alt="Supported Architectures"/>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+## <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="28"> کارت زبان‌های GitHub
+
+<p align="center">
+  <a href="https://github.com/VIDAKHOSHPEY22/github-languages-card">
+    <img
+      src="https://github-languages-card.vercel.app/api/top-languages?username=VIDAKHOSHPEY22&theme=darkNeon"
+      width="760"
+      alt="GitHub Languages Card"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <strong>هر پروفایل GitHub را به یک کارت تحلیلی تمیز و قابل‌اشتراک از زبان‌ها تبدیل کن.</strong>
+  <br>
+  ساخته‌شده برای پروفایل‌های README، پورتفولیوها، نمایش توسعه‌دهندگان و جوامع متن‌باز.
+</p>
+
+<p align="center">
+
+<a href="https://github.com/VIDAKHOSHPEY22/github-languages-card">
+  <img src="https://img.shields.io/github/stars/VIDAKHOSHPEY22/github-languages-card?style=for-the-badge&color=6D28D9&logo=github&logoColor=white" alt="GitHub Stars" />
+</a>
+
+<a href="https://github-languages-card.vercel.app">
+  <img src="https://img.shields.io/badge/Live_Demo-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+</a>
+
+</p>
+
+</div>
+
+---
+
+## 👩‍💻 درباره‌ی من
+
+توسعه‌دهنده فول‌استک • مشارکت‌کننده در متن‌باز • سازنده‌ی کارت زبان‌های GitHub
+
+<p align="center">
+  <sub>🇬🇧 <strong>Vida Khoshpey</strong> — Full-Stack Developer • Open Source Contributor</sub>
+</p>
+
+---
+
+<div align="center">
+
+### 🏆 فعالیت متن‌باز
+
+<a href="https://committers.top/iran">
+  <img src="https://user-badge.committers.top/iran/VIDAKHOSHPEY22.svg" width="240" />
+</a>
+
+<img src="https://img.shields.io/badge/Open_Source_Contributor-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Developer_Tools_Creator-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Building_Developer_Products-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
+
+<sub>ساخت محصولاتی که توسعه‌دهندگان عاشق استفاده از آن‌ها هستند ⚡</sub>
+
+</div>
+
+---
+## 💻 تخصص فنی
+
+<div align="center">
+
+| **زبان‌ها** | **فرانت‌اند** | **بک‌اند** |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,c" height="45"/> | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="45"/> | <img src="https://skillicons.dev/icons?i=django,flask,nodejs" height="45"/> |
+| `Python` • `JS` • `TS` • `C++` • `C` | `React` • `Next.js` • `Tailwind` | `Django` • `Flask` • `Node.js` |
+
+| **پایگاه‌داده** | **هوش مصنوعی و یادگیری ماشین** | **اینترنت اشیا و سخت‌افزار** |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite,mongodb,supabase" height="45"/> | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" height="45"/> | <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" height="45"/> |
+| `PostgreSQL` • `MySQL` • `SQLite` • `MongoDB` • `Supabase` | `PyTorch` • `TensorFlow` • `OpenCV` | `Arduino` • `Pi` • `ESP32` |
+
+| **دواپس و ابر** | **ابزارها و IDEها** |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,bash,vercel" height="45"/> | <img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,figma" height="45"/> |
+| `Docker` • `Git` • `Actions` • `Linux` • `Bash` • `Vercel` | `VS Code` • `PyCharm` • `Postman` • `Figma` |
+
+</div>
+
+---
+
+# پروژه‌های شاخص
+
+---
+
+### Dumirror — شرکت نرم‌افزاری و جامعه‌ی توسعه‌دهندگان
+
+`Next.js` `React` `TypeScript` `MongoDB` `Clerk` `Tailwind CSS`
+
+یک شرکت نرم‌افزاری و جامعه‌ی توسعه‌دهندگان با تمرکز بر ساخت نرم‌افزارهای هدفمند و ایجاد فرصت برای توسعه‌دهندگان جهت یادگیری، همکاری و اشتراک دانش.
+
+- بنیان‌گذار و سازنده‌ی Dumirror
+- پلتفرم جامعه‌محور برای توسعه‌دهندگان
+- احراز هویت با Clerk و OAuth
+- سیستم پرسش و پاسخ جامعه‌محور
+- انجمن اختصاصی توسعه‌دهندگان روی زیردامنه‌ی جداگانه
+- توسعه‌ی نرم‌افزار و محصولات دیجیتال
+
+<p align="left">
+  <a href="https://dumirror.com">
+    <img src="https://img.shields.io/badge/Visit%20Website-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6D28D9" alt="Visit Dumirror Website" />
+  </a>
+  <a href="https://forum.dumirror.com">
+    <img src="https://img.shields.io/badge/Developer%20Forum-8B5CF6?style=for-the-badge&logo=discourse&logoColor=white&labelColor=6D28D9" alt="Visit Developer Forum" />
   </a>
 </p>
 
 ---
 
-## 💻 مهارت‌های فنی
+### Dumirror Academy — پلتفرم آموزش آنلاین
 
-| زبان         | کاربرد اصلی                           | سطح مهارت       |
-|--------------|----------------------------------------|-----------------|
-| پایتون 🐍    | APIهای وب، اتوماسیون، هوش مصنوعی/یادگیری ماشین | ⭐⭐⭐⭐☆ (پیشرفته) |
-| جاوااسکریپت ✨ | رابط‌های پویا، منطق SPA                | ⭐⭐⭐⭐☆ (پیشرفته) |
-| HTML5 🧱     | نشانه‌گذاری معنایی، دسترسی‌پذیری       | ⭐⭐⭐⭐⭐ (حرفه‌ای)  |
-| CSS3 🎨      | طراحی واکنش‌گرا، انیمیشن‌ها            | ⭐⭐⭐⭐☆ (پیشرفته) |
-| C 🧠         | الگوریتم‌ها، مبانی CS50               | ⭐⭐⭐☆☆ (متوسط)   |
-| SQL 🗃️      | مدل‌سازی داده، بهینه‌سازی کوئری        | ⭐⭐⭐☆☆ (متوسط)   |
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `Telegram Bot API`
 
----
+یک پلتفرم کامل مدیریت یادگیری که دانشجویان، مدرسان و مدیران را در یک تجربه‌ی آموزشی یکپارچه به هم متصل می‌کند.
 
-## 🧰 فریمورک‌ها و ابزارها
+- بنیان‌گذار و توسعه‌دهنده‌ی فول‌استک
+- مدیریت دوره‌های آنلاین و آفلاین
+- احراز هویت با Google OAuth
+- ورود بدون رمز عبور با کد تأیید ایمیلی
+- تأیید شماره تلفن با OTP برای به‌روزرسانی حساب
+- داشبوردهای اختصاصی دانشجو، مدرس و مدیر
+- اتصال به ربات تلگرام برای اطلاع‌رسانی و به‌روزرسانی خودکار
+- پشتیبانی مشتریان از طریق تلگرام
+- چت زنده‌ی داخلی برای پشتیبانی مستقیم در وب‌سایت
+- صدور، تحویل و تأیید گواهی‌نامه‌های آنلاین و آفلاین
+- یکپارچه‌سازی پرداخت و مدیریت ثبت‌نام
+- ابزارهای مدیریتی برای دوره‌ها، کاربران، ثبت‌نام‌ها و گواهی‌نامه‌ها
+- کمپین‌های تخفیف و پیشنهادهای ویژه برای دوره‌های آنلاین
 
-| دسته‌بندی       | ابزار / کتابخانه‌ها                           |
-|----------------|------------------------------------------------|
-| بک‌اند         | جنگو، فلاسک                                   |
-| فرانت‌اند      | ری‌اکت، بوت‌استرپ، Alpine.js، جی‌کوئری        |
-| UI و انیمیشن‌ها | Web Animations API، Canvas، Lottie            |
-| پایگاه‌داده‌ها | SQLite، PostgreSQL                            |
-| ابزار توسعه   | گیت، گیت‌هاب، داکر، VS Code، Netlify، Heroku  |
-
----
-
-## ✨ پروژه‌های برجسته
-
-### 🌌 Nebula Works - رابط مدیریت سه‌بعدی فضایی  
-ساخته شده برای چالش جامع فرانت‌اند Dev.to  
-→ خالص با HTML، CSS و جاوااسکریپت  
-→ سیاره‌های سه‌بعدی الهام‌گرفته از تصاویر ناسا  
-→ بدون فریمورک. فقط کد، کیهان و خلاقیت  
-
-🔗 [مخزن Nebula - Works 🚀](https://github.com/VIDAKHOSHPEY22/Nebula-Works)
+<p align="left">
+  <a href="https://dumirror.ir">
+    <img src="https://img.shields.io/badge/Visit%20Academy-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6D28D9" alt="Visit Dumirror Academy" />
+  </a>
+</p>
 
 ---
 
-### 🎓 سری Harvard CS50  
-**فناوری:** C · پایتون · جنگو · فلاسک · جاوااسکریپت · SQL  
-تکمیل دوره‌های CS50x، CS50W، CS50P و CS50AI — فقط CS50x به‌طور کامل در گیت‌هاب سازماندهی شده است.  
+### Ready Aim Learn — پلتفرم یادگیری Django
 
-📁 [مخزن CS50x - هاروارد 🎓](https://github.com/VIDAKHOSHPEY22/cs50x)
+`Python` `Django` `PostgreSQL` `HTML` `CSS` `JavaScript` `Stripe` `PayPal`
+
+یک پلتفرم جامع یادگیری و رزرو دوره که با Django توسعه داده شده است.
+
+- یکپارچه‌سازی درگاه‌های پرداخت Stripe و PayPal
+- قابلیت‌های رزرو دوره و مدیریت یادگیری
+- اتصال به پایگاه‌داده PostgreSQL
+- استقرار روی Render با دامنه‌ی فعال
+- مخزن خصوصی زیر سازمان Gemoriel
+
+<p align="left">
+  <a href="https://ready-aim-learn.com">
+    <img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6D28D9" alt="Ready Aim Learn Live Demo" />
+  </a>
+</p>
 
 ---
 
-# 👯 دوقلوهای رویایی توسعه: ویدا و یلدا
+### Nebula Works — رابط مدیریتی سه‌بعدی فضایی
+
+`HTML` `CSS` `Vanilla JavaScript`
+
+یک رابط تعاملی با تم فضایی که برای **چالش Dev.to Holistic Frontend Challenge** ساخته شده است.
+
+- جلوه‌های بصری سیاره‌ای با الهام سه‌بعدی
+- رابط با الهام از فضا و تصاویر ناسا
+- توسعه‌یافته بدون فریم‌ورک‌های فرانت‌اند
+
+<p align="left">
+  <a href="https://vidakhoshpey22.github.io/Nebula-Works">
+    <img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6D28D9" alt="Nebula Works Live Demo" />
+  </a>
+  <a href="https://github.com/VIDAKHOSHPEY22/Nebula-Works">
+    <img src="https://img.shields.io/badge/GitHub%20Repository-24292E?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="Nebula Works Repository" />
+  </a>
+</p>
+
+---
+
+### مجموعه‌ی Harvard CS50
+
+`C` `Python` `Django` `Flask` `JavaScript` `SQL`
+
+دوره‌های **CS50x، CS50W، CS50P و CS50AI** را کامل کرده‌ام؛ شامل مبانی علوم کامپیوتر، توسعه‌ی وب، برنامه‌نویسی پایتون و هوش مصنوعی.
+
+<p align="left">
+  <a href="https://github.com/VIDAKHOSHPEY22/cs50x">
+    <img src="https://img.shields.io/badge/GitHub%20Repository-24292E?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="CS50x Repository" />
+  </a>
+</p>
+
+
+---
+
+# 👯 دوقلوهای توسعه‌دهنده: ویدا و یلدا
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8A2BE2&center=true&vCenter=true&width=435&lines=Twin+Developers+Creating+Magic;Double+The+Creativity;Half+The+Bugs;Perfect+Code+Sync" alt="Typing SVG" />
+</p>
 
 <div align="center">
 
-### 🧙‍♀️ توسعه‌دهندگان قدرتمند دوقلو  
-*"دو ذهن، یک دیدگاه - ساخت شگفتی‌های دیجیتال با همگام‌سازی کامل"* ✨
+### 🧙‍♀️ توسعه‌دهندگان دوقلوی قدرتمند
+*"دو ذهن، یک چشم‌انداز — ساخت شگفتی‌های دیجیتال با هم‌آهنگی کامل"* ✨
 
 </div>
 
@@ -92,7 +311,7 @@
   <tr>
     <td align="center" width="200">
       <a href="https://github.com/VIDAKHOSHPEY22">
-        <img src="https://github.com/VIDAKHOSHPEY22.png?size=200" width="160" style="border-radius: 50%; border: 4px solid #8A2BE2; box-shadow: 0 8px 16px rgba(138, 43, 226, 0.3);" alt="ویدا"/>
+        <img src="https://github.com/VIDAKHOSHPEY22.png?size=200" width="160" style="border-radius: 50%; border: 4px solid #8A2BE2; box-shadow: 0 8px 16px rgba(138, 43, 226, 0.3);" alt="Vida"/>
         <br />
         <sub>
           <b style="color: #8A2BE2; font-size: 1.2em;">ویدا</b>
@@ -106,7 +325,7 @@
       </span>
       <br /><br />
       <a href="https://github.com/VIDAKHOSHPEY22">
-        <img src="https://img.shields.io/badge/-پروفایل_ویدا-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="گیت‌هاب ویدا"/>
+        <img src="https://img.shields.io/badge/-Vida's_Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Vida's GitHub"/>
       </a>
     </td>
     <td align="center" width="100">
@@ -114,7 +333,7 @@
     </td>
     <td align="center" width="200">
       <a href="https://github.com/YALDAKHOSHPEY">
-        <img src="https://github.com/YALDAKHOSHPEY.png?size=200" width="160" style="border-radius: 50%; border: 4px solid #BA55D3; box-shadow: 0 8px 16px rgba(186, 85, 211, 0.3);" alt="یلدا"/>
+        <img src="https://github.com/YALDAKHOSHPEY.png?size=200" width="160" style="border-radius: 50%; border: 4px solid #BA55D3; box-shadow: 0 8px 16px rgba(186, 85, 211, 0.3);" alt="Yalda"/>
         <br />
         <sub>
           <b style="color: #BA55D3; font-size: 1.2em;">یلدا</b>
@@ -128,7 +347,7 @@
       </span>
       <br /><br />
       <a href="https://github.com/YALDAKHOSHPEY">
-        <img src="https://img.shields.io/badge/-پروفایل_یلدا-BA55D3?style=for-the-badge&logo=github&logoColor=white" alt="گیت‌هاب یلدا"/>
+        <img src="https://img.shields.io/badge/-Yalda's_Profile-BA55D3?style=for-the-badge&logo=github&logoColor=white" alt="Yalda's GitHub"/>
       </a>
     </td>
   </tr>
@@ -137,140 +356,160 @@
 <div align="center">
   
 ### 🔮 ابرقدرت‌های دوقلو
-**کدنویسی همگام** • **دیباگ دوبرابری** • **طوفان فکری مشترک** • **برنامه‌نویسی جفتی ایده‌آل**
+**کدنویسی هم‌زمان** • **دیباگ دوبرابر** • **طوفان فکری مشترک** • **برنامه‌نویسی جفتی کامل**
 
-[![دنبال‌کنندگان گیت‌هاب](https://img.shields.io/github/followers/VIDAKHOSHPEY22?label=دنبال_کردن_ویدا&style=social)](https://github.com/VIDAKHOSHPEY22)
-[![دنبال‌کنندگان گیت‌هاب](https://img.shields.io/github/followers/YALDAKHOSHPEY?label=دنبال_کردن_یلدا&style=social)](https://github.com/YALDAKHOSHPEY)
+[![GitHub Followers](https://img.shields.io/github/followers/VIDAKHOSHPEY22?label=Follow%20Vida&style=social)](https://github.com/VIDAKHOSHPEY22)
+[![GitHub Followers](https://img.shields.io/github/followers/YALDAKHOSHPEY?label=Follow%20Yalda&style=social)](https://github.com/YALDAKHOSHPEY)
 
-[![ستاره‌های گیت‌هاب](https://img.shields.io/github/stars/VIDAKHOSHPEY22?label=ستاره‌های_ویدا&style=social)](https://github.com/VIDAKHOSHPEY22)
-[![ستاره‌های گیت‌هاب](https://img.shields.io/github/stars/YALDAKHOSHPEY?label=ستاره‌های_یلدا&style=social)](https://github.com/YALDAKHOSHPEY)
-
-</div>
-
----
-
-## 📈 آمار گیت‌هاب
-
-<div align="center" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 20px;">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=VIDAKHOSHPEY22&show_icons=true&hide_border=true&bg_color=fff0f9&title_color=ab47bc&icon_color=ec407a&text_color=6a1b9a&cache_bust=1" alt="آمار کلی گیت‌هاب" style="height: 170px; border-radius: 15px; box-shadow: 0 4px 8px rgba(138,43,226,0.2);" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIDAKHOSHPEY22&layout=compact&hide_border=true&bg_color=fff0f9&title_color=ab47bc&text_color=6a1b9a&cache_bust=1" alt="زبان‌های برتر" style="height: 170px; border-radius: 15px; box-shadow: 0 4px 8px rgba(138,43,226,0.2);" />
-
-</div>
-
-<div align="center" style="margin-top: 30px;">
-
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=VIDAKHOSHPEY22&theme=pink-panda&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="آمار پیوسته گیت‌هاب" style="height: 190px; border-radius: 15px; box-shadow: 0 4px 12px rgba(186,85,211,0.3);" />
+[![GitHub Stars](https://img.shields.io/github/stars/VIDAKHOSHPEY22?label=Vida's%20Stars&style=social)](https://github.com/VIDAKHOSHPEY22)
+[![GitHub Stars](https://img.shields.io/github/stars/YALDAKHOSHPEY?label=Yalda's%20Stars&style=social)](https://github.com/YALDAKHOSHPEY)
 
 </div>
 
 ---
 
-## 📬 ارتباط با من
+<h2 align="center" style="margin-top: 40px; margin-bottom: 30px;">
+  <font size="7">
+    <b>
+      <span style="background: linear-gradient(120deg, #DA70D6, #FF69B4); -webkit-background-clip: text; background-clip: text; color: transparent;">
+        📈 آمار GitHub
+      </span>
+    </b>
+  </font>
+</h2>
 
 <div align="center">
 
-  <!-- ردیف 1 -->
+  <div style="margin-bottom: 30px;">
+    <img 
+      src="https://github-readme-stats.vercel.app/api?username=VIDAKHOSHPEY22&show_icons=true&theme=radical&hide_border=true&title_color=DA70D6&icon_color=FF69B4&text_color=C8A2C8&bg_color=0d1117&ring_color=BA55D3&border_radius=18"
+      width="520"
+    />
+  </div>
+
+  <div style="margin-bottom: 30px;">
+    <img 
+      src="https://streak-stats.demolab.com?user=VIDAKHOSHPEY22&theme=radical&hide_border=true&ring=DA70D6&fire=FF69B4&currStreakNum=E6E6FA&currStreakLabel=DA70D6&sideNums=C8A2C8&sideLabels=BA55D3&dates=A9C9FF&background=0d1117"
+      width="520"
+    />
+  </div>
+
+  <div style="margin-bottom: 30px;">
+    <img 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIDAKHOSHPEY22&theme=radical&hide_border=true&layout=compact&title_color=DA70D6&text_color=C8A2C8&bg_color=0d1117&border_radius=18"
+      width="420"
+    />
+  </div>
+
+</div>
+
+
+---
+
+## 📬 راه‌های ارتباطی
+
+<div align="center">
+
+  <!-- Row 1 -->
   <a href="mailto:vidatwin18@gmail.com">
-    <img src="https://img.shields.io/badge/ایمیل-vidatwin18@gmail.com-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-vidatwin18@gmail.com-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://discord.com/">
-    <img src="https://img.shields.io/badge/دیسکورد-@vidatwin23-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Discord-@vidatwin23-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
   </a>
   <br/>
 
-  <!-- ردیف 2 -->
+  <!-- Row 2 -->
   <a href="https://dev.to/vidakhoshpey22">
     <img src="https://img.shields.io/badge/Dev.to-@vidakhoshpey22-000000?style=for-the-badge&logo=dev.to&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/vida-khoshpey-820124265/">
-    <img src="https://img.shields.io/badge/لینکداین-Vida_Khoshpey-4B0082?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Vida_Khoshpey-4B0082?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://www.instagram.com/vida_twin">
-    <img src="https://img.shields.io/badge/اینستاگرام-vida__twin-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-vida__twin-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 
 </div>
 
 ---
-## 🐍 مار مشارکت‌های گیت‌هاب
+## 💖 حمایت از کار من
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/output/github-contribution-grid-snake.svg" alt="مار در حال خوردن مشارکت‌ها" />
+
+<a href="https://coffeebede.com/vidakhoshpey" target="_blank" rel="noopener"><img src="https://coffeebede.com/banner.svg?u=vidakhoshpey&bg=da91ee&mbg=966b45&cbg=dd3cc7" width="468" height="100" alt="برام یه قهوه بخر" /></a>
+
+> *اگر پروژه‌های من به تو کمک می‌کنند، می‌توانی از من حمایت کنی.* 💜
+
 </div>
 
 ---
 
-## 😼 حال و هوای میم
+<div align="center">
 
-<p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="600" alt="گربه جدی در حال کدنویسی" />
-  <br/>
-  <em>"مثل یک افسانه تایپ می‌کنم. مثل یک انسان وحشت می‌کنم." 😹</em>
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
 
----
+### کارت به کارت
 
-## 💖 حمایت از کارهای من
+**بلوبانک · بانک سامان**  
+<sub>ویدا خوش پی</sub>
 
-سلام! 👋  
-متأسفانه **GitHub Sponsors** در کشور من در دسترس نیست.  
-اما حمایت شما برایم بسیار ارزشمند است! راه‌های ساده و ایمن برای حمایت از سفر من در دنیای متن‌باز و ماجراجویی‌های یادگیری:
+<br>
 
----
+`6219 8619 9870 5742`
 
-### 💳 حمایت از طریق بانک ایرانی (بلوبانک)
+</td>
+<td align="center" width="50%">
 
-اگر در ایران 🇮🇷 هستید و می‌خواهید مستقیماً از من حمایت کنید، می‌توانید کد QR بلوبانک زیر را اسکن کنید یا از شماره کارت استفاده کنید:
+### 📲 اسکن سریع
 
-<p align="center">
-  <img src="https://github.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/blob/ccd57e0c0e95d523d1ecc01265392c31d77cf3ba/BluBank_User_QR_1404_4_14_150802.jpg?raw=true" alt="کد QR بلوبانک" width="220" />
-</p>
+<img src="https://github.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/blob/main/BluBank_User_QR_1404_4_14_150802.jpg?raw=true" width="150" style="border-radius: 12px; border: 2px solid #ba6fdc; box-shadow: 0 0 16px rgba(186, 111, 220, 0.5);"/>
 
-<div align="center" style="font-size:1.1em; font-weight:bold; margin-bottom: 1em;">
-  شماره کارت: <code>6219‑8619‑9870‑5742</code><br/>
-  <small>(بلوبانک - بانک سامان)<br/>دارنده حساب: ویدا خوش پی</small>
+<sub>برای انتقال اسکن کن</sub>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### ₿ رمزارز
+
+| | شبکه | آدرس |
+|:--:|:--|:--|
+| ![USDT](https://img.shields.io/badge/-USDT-26A17B?style=flat-square&logo=tether&logoColor=white) | TRC20 | `TBC28jbxtBGytLQdVZjJmf73ULJunvTghT` |
+| ![BTC](https://img.shields.io/badge/-BTC-F7931A?style=flat-square&logo=bitcoin&logoColor=white) | Bitcoin | `bc1q99fjq70uggsyxf2npmpgzd40w3tx7mpxfgwnuf` |
+| ![ETH](https://img.shields.io/badge/-ETH-3C3C3D?style=flat-square&logo=ethereum&logoColor=white) | ERC20 | `0x2F23eadfF52f67Fb9a7d5ed9f36E921cC164C795` |
+
 </div>
 
 ---
 
-### ₿ حمایت از طریق ارز دیجیتال
+<div align="center">
 
-ترجیح می‌دهید ناشناس یا بین‌المللی حمایت کنید؟  
-می‌توانید ارز دیجیتال به آدرس‌های زیر ارسال کنید:
+💜 <sub>حمایت شما مستقیماً به نگهداری و بهبود پروژه‌های متن‌باز کمک می‌کند.</sub>
 
----
+</div>
 
-#### USDT (TRC20)  
-📬 **آدرس کیف پول:**  
-`TBC28jbxtBGytLQdVZjJmf73ULJunvTghT`  
+## 👾 هزارتوی Pacman
 
-🔗 [![ارسال از طریق Trust Wallet](https://img.shields.io/badge/ارسال_از_طریق-Trust_Wallet-4caf50?style=for-the-badge&logo=trustwallet&logoColor=white)](https://link.trustwallet.com/send?coin=195&address=TBC28jbxtBGytLQdVZjJmf73ULJunvTghT&token_id=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t)  
-<br>
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tether.svg" alt="لوگو USDT" width="36" style="vertical-align:middle;" />
-
----
-
-#### بیت‌کوین (BTC)  
-📬 **آدرس کیف پول:**  
-`bc1q99fjq70uggsyxf2npmpgzd40w3tx7mpxfgwnuf`  
-
-🔗 [![ارسال از طریق Trust Wallet](https://img.shields.io/badge/ارسال_از_طریق-Trust_Wallet-4caf50?style=for-the-badge&logo=trustwallet&logoColor=white)](https://link.trustwallet.com/send?coin=0&address=bc1q99fjq70uggsyxf2npmpgzd40w3tx7mpxfgwnuf)  
-<br>
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bitcoin.svg" alt="لوگو بیت‌کوین" width="36" style="vertical-align:middle;" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/VIDAKHOSHPEY22/VIDAKHOSHPEY22/output/pacman-contribution-graph.svg">
+</picture>
 
 ---
+<div align="center">
 
-#### اتریوم (ETH)  
-📬 **آدرس کیف پول:**  
-`0x2F23eadfF52f67Fb9a7d5ed9f36E921cC164C795`  
+<a href="#top">
+  <img src="https://img.shields.io/badge/⬆️%20BACK%20TO%20TOP%20⬆️-FF69B4?style=for-the-badge&labelColor=0d1117&color=8A2BE2&logo=rocket&logoColor=white" />
+</a>
 
-🔗 [![ارسال از طریق Trust Wallet](https://img.shields.io/badge/ارسال_از_طریق-Trust_Wallet-4caf50?style=for-the-badge&logo=trustwallet&logoColor=white)](https://link.trustwallet.com/send?coin=60&address=0x2F23eadfF52f67Fb9a7d5ed9f36E921cC164C795)  
-<br>
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/ethereum.svg" alt="لوگو اتریوم" width="36" style="vertical-align:middle;" />
+<br><br>
 
----
+<sub>ممنون که سر زدی ⚡ — ویدا خوش پی (Vida Khoshpey)</sub>
 
-🙏 از سخاوت شما بسیار سپاسگزارم!  
-حمایت شما واقعاً به اشتیاق من برای ادامه خلق و اشتراک‌گذاری نیرو می‌دهد. ❤️
+</div>
